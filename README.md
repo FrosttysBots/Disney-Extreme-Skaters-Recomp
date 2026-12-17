@@ -1,3 +1,6 @@
+DEPRECATED FOR NOW WILL COME BACK WITH A MORE COMPLETE VERSION SOON
+
+
 # Disney's Extreme Skate Adventure, in Rust
 
 ![Twelve characters mid-trick across the game's levels](docs/screenshots/collage.png)
